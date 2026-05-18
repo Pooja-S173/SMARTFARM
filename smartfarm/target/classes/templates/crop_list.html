@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Crop List</title>
+</head>
+<body>
+
+<h2>All Crops</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Quantity</th>
+        <th>Price</th>
+    </tr>
+
+    <tr th:each="crop : ${crops}">
+        <td th:text="${crop.id}"></td>
+        <td th:text="${crop.name}"></td>
+        <td th:text="${crop.quantity}"></td>
+        <td th:text="${crop.price}"></td>
+    </tr>
+</table>
+
+<br>
+<a href="/crop">Add New Crop</a>
+
+</body>
+</html>

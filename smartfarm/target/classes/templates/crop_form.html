@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Crop</title>
+</head>
+<body>
+<h2>Add New Crop</h2>
+
+<form th:action="@{/crop}" th:object="${crop}" method="post">
+    Name: <input type="text" th:field="*{name}" required><br><br>
+    Quantity: <input type="number" th:field="*{quantity}" required><br><br>
+    Price: <input type="number" th:field="*{price}" required><br><br>
+
+    <button type="submit">Save</button>
+</form>
+
+<br>
+<a href="/crop/list">View Crop List</a>
+</body>
+</html>
